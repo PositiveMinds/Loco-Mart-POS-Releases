@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.6",
-    "notes":  "Shelf locations for products (search, filter and picking lists by shelf). Wi-Fi orders served first come, first served, with each order\u0027s place shown. Support tickets now go straight to Loco Mart support. New theme colours, Loco Mart user manual, and searchable settings. Also includes everything since 1.0.3: two-way phone sync of products, customers and photos, product photo gallery, the shop Wi-Fi catalogue and orders add-on, and the double-payment fix at the till.",
-    "pub_date":  "2026-12-10T16:20:31Z",
+    "version":  "1.0.7",
+    "notes":  "Keeps the extra product photos added on phones (Loco Mart POS phone app 0.3.7): the phone\u0027s main photo first, then its others, alongside the desktop\u0027s own pictures. Includes everything in 1.0.6: shelf locations, first come first served Wi-Fi orders, support tickets sent straight to Loco Mart support, theme colours and the Loco Mart user manual.",
+    "pub_date":  "2026-12-10T16:51:31Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaEtzRUt3SXpsRCt1VGV2Y3RHeDVBdzN0WnM5RWVrR0tKdGI1QWwwVjdkbjQyT0p4YjllTFFqUmpSYWNDbVFpTEhNUnI1SXhPRkNPZmp0SEVZVjFXMEJTdmFhN2VFYVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE5NTQwCWZpbGU6TG9jbyBNYXJ0IFBPU18xLjAuNl94NjQtc2V0dXAuZXhlCkdPOUNjbWVmLzhjMDcvMS9sUzJsemZvM2JKZElMSndvQ202MFN6aWRUUzFXODJxaktFRXVLeHA4ZmtuL1JUMWlVaGJaSVJlU2szNXZJd3ZkRTUzeEFBPT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/desktop-v1.0.6/Loco-Mart-POS-Setup_1.0.6.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaEtzRUt3SXpsRDBpNm1KaEVCRFp6N0lpamxGRUxkd1JmaXpOejVibWRNbHhrL2tab1M4S0pVZTBGWEd5S0lpSXdHaG5xNHNlZ1BuQVB5V291Rjg4Z09NVUFqbVRGT3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTIxNDI4CWZpbGU6TG9jbyBNYXJ0IFBPU18xLjAuN194NjQtc2V0dXAuZXhlCnBzemJjNnRKc3BoWDZxTjFlUTNCQ0RQd08rREFLMXpBQ1lDMHp5YnJHMVpSSGplT3hvQWIzQzBEMHFCOTltejkwU1VlOC81a3dJMTdUOHJ2RmVHUkJnPT0K",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/desktop-v1.0.7/Loco-Mart-POS-Setup_1.0.7.exe"
                                          }
                   }
 }
