@@ -1,8 +1,8 @@
 {
-    "version":  "0.3.6",
-    "versionCode":  9,
-    "apkUrl":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/pos-v0.3.6/Loco-Mart-POS_0.3.6.apk",
-    "notes":  "Email from the phone works again: test emails and payment reminders send from the shop\u0027s Gmail, with the Loco Mart logo. Clearer messages when sending fails.",
-    "pub_date":  "2026-11-23T12:57:34Z",
-    "sha256":  "34c3450ed42e2b85fac0c5f400b9276bfaf37ccd0440586ed0b0f3a0adaa4fc0"
+    "version":  "0.3.7",
+    "versionCode":  10,
+    "apkUrl":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/pos-v0.3.7/Loco-Mart-POS_0.3.7.apk",
+    "notes":  "Several photos per product: pick many at once from the gallery or take more with the camera (up to 8), choose the main one, and swipe through them on the product screen. Shelf locations for products. Take shop Wi-Fi orders on the phone itself (shop Wi-Fi or the phone\u0027s hotspot), served first come, first served. Colour themes and grouped settings. Extra photos reach the desktop from Loco Mart POS 1.0.7.",
+    "pub_date":  "2026-12-10T16:45:31Z",
+    "sha256":  "70703188711b03058721a54fe8e33120d55137169df11e62d25d7c199aa1228b"
 }
