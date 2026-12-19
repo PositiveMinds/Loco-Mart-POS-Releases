@@ -1,0 +1,11 @@
+{
+    "version":  "0.3.0",
+    "notes":  "First release: Software website, Loco Mart POS subscribers, payments and support, Wi-Fi Market content and shops.",
+    "pub_date":  "2026-12-19T15:31:06Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXIrWVVUU2dmeEx4anNqeitqa2pZY0g4ZjZoRUg3YW55K1NydStuZFI0Tmg1NTk2TmpCclp1SlZ6cFk1a0JGc3Vxa2dxL1RuREZSUXZwUGJKWnQzTkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk0MTY4CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMApKWGFhMTZDcjNybHBIbW95bUpLSkxKdStQaFV5VEo2TzluV3h5YnVwYXZGRzEwSzhDQUNIS2c1UDNsQzdNMFdJbVBwZUF4Wk15cXd5TDl3Z1dmMFZDdz09Cg==",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.3.0/Loco-Mart-Admin-Setup_0.3.0.exe"
+                                         }
+                  }
+}
