@@ -1,11 +1,11 @@
 {
-    "version":  "0.4.0",
-    "notes":  "Internet screen: sell internet on the Wi-Fi with vouchers, guest vouchers, and see or free the phone a voucher is locked to. POS subscribers: a free licence that never ends, for your own shop or developer PC.",
-    "pub_date":  "2026-12-20T06:09:56Z",
+    "version":  "0.5.0",
+    "notes":  "Forgot your password? on the sign-in screen: owners get a code by email and choose a new password. Subscribers: copy a licence key with one click; a new licence is copied as soon as it is made. New licence keys start with LOCO-.",
+    "pub_date":  "2026-12-20T07:28:02Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWWl3bk9qN0lManZqMGUzRnMwaWVTK2QyUHltOHRsWHkyZ2FoZEpLQm9lR2VmUUF3Y056anhUcTZwTVFnOHpVMFluNEdYckYxZk56eU1ZRzNpYWVEVFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ2OTUyCWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMApFZVhQSCtsQXZqVlpoNExKZmJyZjUvY1NENWQwK3FqTkUwSmN5VjB3MUVnZ2QzbCt5Ky9NdlZWZGJzZjA0Qk5OYjg5K0pTN2EwUitDYXBLbHdUSGJEdz09Cg==",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.4.0/Loco-Mart-Admin-Setup_0.4.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWWkxY3Y2KzVZYXJqSFRxekNnRUdWdE1ublpkZmIzekRNVUZSNS92WDNHT3ZyV3dJUjRIRm1hUmFkQU5VejZoaFNiL2J5TmtPV3pwbUJ0Z1IvUU8vMUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzUxNjY1CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMApRNnJEaVVDYXlENXlOdFVSK3lEbHFsMHV6OW9ReTM2dUJCTExHUGhtTXBDd2RyU3RCOUZ6SDBkVWUrVDdTZVFOVXc4OVorNllXS1BZK0R1a1E3NEhCZz09Cg==",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.5.0/Loco-Mart-Admin-Setup_0.5.0.exe"
                                          }
                   }
 }
