@@ -1,11 +1,11 @@
 {
-    "version":  "0.7.0",
-    "notes":  "Shops: a new Fee and reminders button. Change the monthly fee and the days of grace, and choose the reminder texts shop owners get: some days before their fee is due, on the date, and on the last day of grace.",
-    "pub_date":  "2026-12-20T16:47:40Z",
+    "version":  "0.8.0",
+    "notes":  "Internet: a new Router tab. It checks the MikroTik for everything the Wi-Fi Market needs (sign-in, walled garden, firewall, shops.wifi, the Loco Wi-Fi pages) and fixes it with one button, pages included: no more WinBox uploads. Also: a setup script for a brand-new router.",
+    "pub_date":  "2026-12-20T17:22:55Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWW02VGxjTXZ3NjNqMkVZeHZpRlN0R2tLci8rbTR6aHZ4VVY3WFpSRDlTc3F0bGdyUW1HRHdBQkRnN1lpcDFxbVFJNnZyQWc2RjgwQkNKNW8vamVNZ1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg1MjQ1CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMAp1N0ZITklzU1dTamIvZUM1RkhEU080MnN1QUgzVGxtU3FSWnRXaHVjL09yK0UzcExmSmtMUHQ1TytjWHBkd29EV1JxMEJmbXN0YmhhaXRZT0k3RTZEUT09Cg==",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.7.0/Loco-Mart-Admin-Setup_0.7.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWWszWWZwOFQ1Z2xtMC9uVzhrUVVubFJUY2wwQVhFcFlrQnpUZGxKTWQ1MDU0SlJ1NGxNRENTU09TYU1Kcjl4VEl0dkFzcUo2d3J4WGVvcys5T05lcmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg3MzU4CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMApmaDg1NVExVVBZYUlnTVU4b25HbVlmbUFGMWhjMTk1R1ZtMytkZXBqclBsbVY4T3oxNGdGeG9IZjlFM0dacVZUWlZFc05HdHdKTHFkbFJDYXI0MHBBUT09Cg==",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.8.0/Loco-Mart-Admin-Setup_0.8.0.exe"
                                          }
                   }
 }
