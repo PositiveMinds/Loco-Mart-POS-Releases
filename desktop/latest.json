@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.11",
-    "notes":  "Free internet on receipts: when the shop gives free internet to customers who spend enough (set up in Loco Mart Admin), a sale over the amount prints a free internet code on the receipt. Set it up in Shop Wi-Fi \u003e Setup \u003e Free internet on receipts.",
-    "pub_date":  "2026-12-20T16:17:02Z",
+    "version":  "1.0.12",
+    "notes":  "Products and Inventory: choosing an image with the file picker no longer freezes the window. Branches: the Dashboard, Sales Report and Sales Transactions now filter by branch, start on the branch in the top bar and follow it when you switch; older sales with no branch count for the main branch.",
+    "pub_date":  "2026-12-20T20:26:48Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaEtzRUt3SXpsRDFSY1liV3FFYkRHRXFYREgzaVBsRURMN2x2LzJkWThGYmkwREVrMktIbG1oZ2JTZk9FZ0VuTnFxZHRFVmlIZ1RtbXpOMlpRU1c5VkRUZUZVREhGWUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgzMzcxCWZpbGU6TG9jbyBNYXJ0IFBPU18xLjAuMTFfeDY0LXNldHVwLmV4ZQp3dit2a0R0Rmp5dlBHOE9wSUJxMW1KOG1HTG5wUUFmd1VKMkt0KzZZN2xUYkxxbm4rYTFBTldMaTB2VkFsN3FmYjQ5UnllRTFEc3BCSVFmdFVKWUVEQT09Cg==",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/desktop-v1.0.11/Loco-Mart-POS-Setup_1.0.11.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaEtzRUt3SXpsRDFwcmtXRWoyazllT0RnZTVkVEROa2t4RjlXaHJOYTZvcUFJZzZodGozakFldWdFRmhEK2pxZUE5NmQ4eENpWUp3YnV3eW84VVdOZGhaNFZWM25KU1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk4MzQyCWZpbGU6TG9jbyBNYXJ0IFBPU18xLjAuMTJfeDY0LXNldHVwLmV4ZQpNTU5ZanJwa0U4MXpYMS9OblhUUGVacm9JbTlzTUJPY2cxYitDb25UcTd6bVcvSExNVGhWUFVOdXcyeHdyQkxPRG1OdjlkMy8ycnMxTHlwRDFrcm5CZz09Cg==",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/desktop-v1.0.12/Loco-Mart-POS-Setup_1.0.12.exe"
                                          }
                   }
 }
