@@ -1,11 +1,11 @@
 {
-    "version":  "0.6.0",
-    "notes":  "Internet: a new Free internet tab. Give customers who spend enough free internet: up to 3 levels (spend at least an amount, get a package), counted on Loco Mart till sales (code printed on the receipt) and your shop\u0027s market orders (code by SMS). Shows the till\u0027s address and key to paste into the POS.",
-    "pub_date":  "2026-12-20T16:03:57Z",
+    "version":  "0.7.0",
+    "notes":  "Shops: a new Fee and reminders button. Change the monthly fee and the days of grace, and choose the reminder texts shop owners get: some days before their fee is due, on the date, and on the last day of grace.",
+    "pub_date":  "2026-12-20T16:47:40Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXEyZGNmYnMzTm9WVUhwNHNuOHJncjhYcCtUZENpN00wTFFKcit5WHpsTUVwSmIyS0lMWlNZZ0VYQ29IcmVhWjVUZFc1cTVxbjBXNEttZEtnSU1NVndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgyNjA4CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMAo0VGJxT2gvaXhqbkR3b091dUw0dVBkaW9uZmtBSEoyNFBvL1FtNDFMNm9hSWp4K1JkSjJxbENZd2RlTTU0TWI4ZnBZQmN5eXB0NTNtOXdYR0VvazJDdz09Cg==",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.6.0/Loco-Mart-Admin-Setup_0.6.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWW02VGxjTXZ3NjNqMkVZeHZpRlN0R2tLci8rbTR6aHZ4VVY3WFpSRDlTc3F0bGdyUW1HRHdBQkRnN1lpcDFxbVFJNnZyQWc2RjgwQkNKNW8vamVNZ1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg1MjQ1CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMAp1N0ZITklzU1dTamIvZUM1RkhEU080MnN1QUgzVGxtU3FSWnRXaHVjL09yK0UzcExmSmtMUHQ1TytjWHBkd29EV1JxMEJmbXN0YmhhaXRZT0k3RTZEUT09Cg==",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.7.0/Loco-Mart-Admin-Setup_0.7.0.exe"
                                          }
                   }
 }
