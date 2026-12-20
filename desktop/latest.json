@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.10",
-    "notes":  "Shop Wi-Fi: an optional Get online bar under the catalogue\u0027s search box, opening your internet page (Shop Wi-Fi \u003e Setup \u003e Get online button). Inventory: the Export button now saves your products as a spreadsheet (CSV) that the Wi-Fi Market\u0027s Import CSV reads as it is.",
-    "pub_date":  "2026-12-20T15:20:09Z",
+    "version":  "1.0.11",
+    "notes":  "Free internet on receipts: when the shop gives free internet to customers who spend enough (set up in Loco Mart Admin), a sale over the amount prints a free internet code on the receipt. Set it up in Shop Wi-Fi \u003e Setup \u003e Free internet on receipts.",
+    "pub_date":  "2026-12-20T16:17:02Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaEtzRUt3SXpsRDVtZzlVMTNWMXU5QitsNkFnT3pOcWs1WHhDeGR1dGZ0bVBCOHBxZUdvdHdKblNHNVYxMzd0aHNkd2puYlBsVEswZlMybzNweCszaUdvYWd0anN2dkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc5OTQwCWZpbGU6TG9jbyBNYXJ0IFBPU18xLjAuMTBfeDY0LXNldHVwLmV4ZQpOY1V0Y1Npb1VMYXJZdlh5SlRxYlZva2ZvektvU1hlYlV2S0V1WDN5TGQxYlhxMzk1Z21JU0hTNStuS0tBbGxZQnZWeHAyYmpYUndvZVhTSDdKQmZBQT09Cg==",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/desktop-v1.0.10/Loco-Mart-POS-Setup_1.0.10.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaEtzRUt3SXpsRDFSY1liV3FFYkRHRXFYREgzaVBsRURMN2x2LzJkWThGYmkwREVrMktIbG1oZ2JTZk9FZ0VuTnFxZHRFVmlIZ1RtbXpOMlpRU1c5VkRUZUZVREhGWUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgzMzcxCWZpbGU6TG9jbyBNYXJ0IFBPU18xLjAuMTFfeDY0LXNldHVwLmV4ZQp3dit2a0R0Rmp5dlBHOE9wSUJxMW1KOG1HTG5wUUFmd1VKMkt0KzZZN2xUYkxxbm4rYTFBTldMaTB2VkFsN3FmYjQ5UnllRTFEc3BCSVFmdFVKWUVEQT09Cg==",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/desktop-v1.0.11/Loco-Mart-POS-Setup_1.0.11.exe"
                                          }
                   }
 }
