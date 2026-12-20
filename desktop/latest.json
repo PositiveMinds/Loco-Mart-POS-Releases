@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.9",
-    "notes":  "Licences: the server signs how long a licence is paid for, and a shop that has paid by MoMo switches on by itself (no key to type); renewals keep the same key. Till: receipt shows the Loco Mart logo, has a close button, and its buttons no longer break their text; Order Cart has a cart icon and stays on one line. Plan cards fit their prices at any window size; Out of Stock stays on one line. Bebas Neue and JetBrains Mono fonts now load. New licence keys start with LOCO-.",
-    "pub_date":  "2026-12-20T08:24:18Z",
+    "version":  "1.0.10",
+    "notes":  "Shop Wi-Fi: an optional Get online bar under the catalogue\u0027s search box, opening your internet page (Shop Wi-Fi \u003e Setup \u003e Get online button). Inventory: the Export button now saves your products as a spreadsheet (CSV) that the Wi-Fi Market\u0027s Import CSV reads as it is.",
+    "pub_date":  "2026-12-20T15:20:09Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaEtzRUt3SXpsRCtYYk5IZjNvRTA3bW9JaWJTM1lJMk8yNmdVd2pZTFoySlBabG94cXBvWTFHNkRDa0J5NWxqRUh1RkJWMkY2Vk1pMDl5cU5WcEdNcE1VWld2WmMwU0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU0OTY5CWZpbGU6TG9jbyBNYXJ0IFBPU18xLjAuOV94NjQtc2V0dXAuZXhlCnBMWFJNTm4yVVYzUEtIV24wRDZCb2ZCRE82YzJQRzJyVUtjQ0FaakhUditwZVMwNWNpck5jaGVlTm5za3lMdTZxQWZkUGZ5clBHR05lZTFqTGlCYkJnPT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/desktop-v1.0.9/Loco-Mart-POS-Setup_1.0.9.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaEtzRUt3SXpsRDVtZzlVMTNWMXU5QitsNkFnT3pOcWs1WHhDeGR1dGZ0bVBCOHBxZUdvdHdKblNHNVYxMzd0aHNkd2puYlBsVEswZlMybzNweCszaUdvYWd0anN2dkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc5OTQwCWZpbGU6TG9jbyBNYXJ0IFBPU18xLjAuMTBfeDY0LXNldHVwLmV4ZQpOY1V0Y1Npb1VMYXJZdlh5SlRxYlZva2ZvektvU1hlYlV2S0V1WDN5TGQxYlhxMzk1Z21JU0hTNStuS0tBbGxZQnZWeHAyYmpYUndvZVhTSDdKQmZBQT09Cg==",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/desktop-v1.0.10/Loco-Mart-POS-Setup_1.0.10.exe"
                                          }
                   }
 }
