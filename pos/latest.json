@@ -1,8 +1,8 @@
 {
-    "version":  "0.3.9",
-    "versionCode":  12,
-    "apkUrl":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/pos-v0.3.9/Loco-Mart-POS_0.3.9.apk",
-    "notes":  "New payment screen. Mobile money for Wi-Fi orders, and pay on delivery. The licence check works on the phone on its own.",
-    "pub_date":  "2026-12-20T09:31:10Z",
-    "sha256":  "4e1578d4ff244ac711bf1ac7618f5a794b7f554e9c5c42f60a2e0bf6bf9705d8"
+    "version":  "0.4.0",
+    "versionCode":  13,
+    "apkUrl":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/pos-v0.4.0/Loco-Mart-POS_0.4.0.apk",
+    "notes":  "Choose your kind of business: shop, pharmacy, drug shop, bar, restaurant, boutique, hardware or garage, and switch features on or off. Pack sizes, sizes and colours, bulk prices. Tables, bar tabs and split bills. Garage job cards, bookings, inspections and parts sales. For owners of several branches: see all of them on your phone. If you use the computer app too, update it first.",
+    "pub_date":  "2026-12-26T17:25:56Z",
+    "sha256":  "38dcea382a560f70393bddeb68aabc599a5c100ed6a76a7784e9d508aed531c5"
 }
