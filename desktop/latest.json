@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.12",
-    "notes":  "Products and Inventory: choosing an image with the file picker no longer freezes the window. Branches: the Dashboard, Sales Report and Sales Transactions now filter by branch, start on the branch in the top bar and follow it when you switch; older sales with no branch count for the main branch.",
-    "pub_date":  "2026-12-20T20:26:48Z",
+    "version":  "1.0.13",
+    "notes":  "Choose your kind of business: shop, pharmacy, drug shop, bar, restaurant, boutique, hardware or garage, and switch features on or off. Pack sizes, sizes and colours, bulk prices. Tables, bar tabs, kitchen tickets and split bills. Garage job cards, bookings, inspections and parts sales. For owners of several branches: one dashboard with sales, profit, stock transfers and prices.",
+    "pub_date":  "2026-12-26T17:22:47Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaEtzRUt3SXpsRDFwcmtXRWoyazllT0RnZTVkVEROa2t4RjlXaHJOYTZvcUFJZzZodGozakFldWdFRmhEK2pxZUE5NmQ4eENpWUp3YnV3eW84VVdOZGhaNFZWM25KU1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk4MzQyCWZpbGU6TG9jbyBNYXJ0IFBPU18xLjAuMTJfeDY0LXNldHVwLmV4ZQpNTU5ZanJwa0U4MXpYMS9OblhUUGVacm9JbTlzTUJPY2cxYitDb25UcTd6bVcvSExNVGhWUFVOdXcyeHdyQkxPRG1OdjlkMy8ycnMxTHlwRDFrcm5CZz09Cg==",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/desktop-v1.0.12/Loco-Mart-POS-Setup_1.0.12.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaEtzRUt3SXpsRC9sNW04dTlya29OWmVNTmthTTcya0xZQXlyOWxhM01CKzZHQngxellReFI0NFNnVVlzOUFzRzBzKzdubzROaVh3aHgvdEdTd1ZuQ0pWdkNkVHdhSEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjk4NzkyCWZpbGU6TG9jbyBNYXJ0IFBPU18xLjAuMTNfeDY0LXNldHVwLmV4ZQpFT0h1U0ZmZndtTUpqd2Eyc0dYOXNhV1R3WVhrL2RZNGwvdXZDQ0M1MjJWbEc4RUNxQ0VuMjJuTlJjMlVuQis0bEhRNTFJbytNZngybUJYYkkvdW5DZz09Cg==",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/desktop-v1.0.13/Loco-Mart-POS-Setup_1.0.13.exe"
                                          }
                   }
 }
