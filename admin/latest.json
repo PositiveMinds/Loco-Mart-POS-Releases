@@ -1,11 +1,11 @@
 {
-    "version":  "0.8.0",
-    "notes":  "Internet: a new Router tab. It checks the MikroTik for everything the Wi-Fi Market needs (sign-in, walled garden, firewall, shops.wifi, the Loco Wi-Fi pages) and fixes it with one button, pages included: no more WinBox uploads. Also: a setup script for a brand-new router.",
-    "pub_date":  "2026-12-20T17:22:55Z",
+    "version":  "0.9.0",
+    "notes":  "New Students screen: Academy registrations and sign-ups from the website, with search, full details, a file for Excel, and delete. In Staff, choose who else may see them.",
+    "pub_date":  "2026-12-27T12:33:02Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWWszWWZwOFQ1Z2xtMC9uVzhrUVVubFJUY2wwQVhFcFlrQnpUZGxKTWQ1MDU0SlJ1NGxNRENTU09TYU1Kcjl4VEl0dkFzcUo2d3J4WGVvcys5T05lcmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg3MzU4CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMApmaDg1NVExVVBZYUlnTVU4b25HbVlmbUFGMWhjMTk1R1ZtMytkZXBqclBsbVY4T3oxNGdGeG9IZjlFM0dacVZUWlZFc05HdHdKTHFkbFJDYXI0MHBBUT09Cg==",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.8.0/Loco-Mart-Admin-Setup_0.8.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXFHbmNnNk4xMDJkVVEwMHhGbDEyVmI2TFpzelcvSExLZkN5OFEwZnIrTXpjU3kxNUtFY2hPeE5ZL2NpbGlDYTdwbmVHdVV2NjUxSHF5bHNxZE10L2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc0NzU2CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMApzd0NkVWNPaDlsdnNSWnRIUG9qQWMyQkdZOEhPVUhaa2pBblhLem5JTGduQjU2emhNZ3dBWW1UZWZTLytnOEt5S3RxeTltZjdQYUlpNDhvb0ZMVkZBZz09Cg==",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.9.0/Loco-Mart-Admin-Setup_0.9.0.exe"
                                          }
                   }
 }
