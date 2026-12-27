@@ -1,11 +1,11 @@
 {
-    "version":  "0.16.0",
-    "notes":  "Offline models: four models that translate Luganda, Runyankore and other Ugandan languages, and filters by purpose, language, memory, size and maker.",
-    "pub_date":  "2026-12-27T20:04:15Z",
+    "version":  "0.17.0",
+    "notes":  "Offline models: download voice, picture and video models, try them in the app, and run one text, one voice and one picture or video model together when they fit in memory. The models list has pages. AI settings can connect the speech to text program.",
+    "pub_date":  "2026-12-27T21:14:35Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXBtY1VUalcyMzRmLzFzNUxSbGxUK0ZqRThOSmtTNFl6bWFtK25QbjlYOEdFL3UzUWllNGdVUFpGQ25ndFBHQ0pyZWNKNm9PenBlRGxNWU9zcDZTRmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDAxODIzCWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMTYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNi4wCndMeUNCTGNKcGJQZGhIV3FLRGc4bGw2cTNMcWhDVXpLdDJHM3ViU0dVUzFpYkdEYzZXaFN1WENrVDJOVzBkSUU2Y1NCaW8zcmw0NzVGYys3T3d2ekJBPT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.16.0/Loco-Mart-Admin-Setup_0.16.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWW9hS2U1NFdGZVdKR3RpMWZaQ3ZjV2lOTUdxeHIxSVQvTmNqaEhKTzJYdzlFZklmNzcrUEU5dm8zTlBrbXlzalhpK1NoT04xR3ZIY1lONmxnY2hDR1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA2MDEzCWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMTcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4wCktNdUpCVmw0NUZlRklmTzN6OVIxSW44Q1ZCN0JDOTVRR3NzZnlyMmFPSUZha3Z6cGVDdXdZMmJ2Si9rMmhGSDZVbnhpekorUUxRc1lLUnA3a1ZFWkRBPT0K",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.17.0/Loco-Mart-Admin-Setup_0.17.0.exe"
                                          }
                   }
 }
