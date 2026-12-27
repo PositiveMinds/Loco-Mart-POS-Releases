@@ -1,11 +1,11 @@
 {
-    "version":  "0.12.0",
-    "notes":  "New AI screen (owner only): save Gemini, Claude and ChatGPT keys, connect an offline model on your own computer, choose the models for answers and pictures, and set daily and monthly limits.",
-    "pub_date":  "2026-12-27T15:00:36Z",
+    "version":  "0.13.0",
+    "notes":  "The AI screen now shows how many questions and pictures students used this month, and what they cost.",
+    "pub_date":  "2026-12-27T15:28:53Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWW9sa1BPaFNheUJ4QWZmcGtBSUNOaDVtQmNkZlVpL3pHN0VZRWZqNzRRMVdBOUtnQXRpMGdwSmd2NEpncFFhTWhqUDgzemFhTyt4Z0ptTDhQcTd0T0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgzNjA4CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMTIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4wCllpSWpXUVRaYlg0RXhPK3dyMFYxSkt2TFBXUE4vTDRPMGt6blNUTnJ0aXMwTE1aNVBkNVBVVGtOSzZlRXByK3R0UmJmN1ozaS9FcHY4ekNTOWVNS0J3PT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.12.0/Loco-Mart-Admin-Setup_0.12.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWWxpSTdZZXg1K1RSWTc1eXk1QmFSeTEzK0VXc2xVanpEei8ycGloTkY3UjFGZFh6b2tSeHFWd2RSMVpWZnoxYXptNENPV1J5SGc0YmZOQS9WM0U3Q0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg1MzA0CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wCkZiN1RhaEpBTVBHYTF1RnUzUGFLUXExMmRmVjg2eENvcnM3dlNwbFJUVE5vUnBJYTRSTEZ5cWkwQTZOcEd2NlEwcGVuSVR0cTJJbjIxK0dGd08rY0FnPT0K",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.13.0/Loco-Mart-Admin-Setup_0.13.0.exe"
                                          }
                   }
 }
