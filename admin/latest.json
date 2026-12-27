@@ -1,11 +1,11 @@
 {
-    "version":  "0.10.0",
-    "notes":  "Students: record fees paid, the last day of access, a receipt number and the student\u0027s email, and see who has access.",
-    "pub_date":  "2026-12-27T14:21:46Z",
+    "version":  "0.11.0",
+    "notes":  "A new date picker and searchable dropdowns on every screen.",
+    "pub_date":  "2026-12-27T14:29:27Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWWhsUHdhR253akE0OTQzalJzVHdkRXJ5V2YyclR3eG96ei9yNUc0NXFCemZKSkpHcGcxQUgyZm5kL2VUK2gwcERWY3lpUFF5dkdUa3FWcVM5YzgvOUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgxMjgyCWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMTAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMC4wCkVCZ0Z0UmQrM3NQWFdLTUF3UU9hMjdUYVNNS3BFVVUxZDhlVXR0VmhURHBIckpwVU1SWDdsTmlJd1ZtUmpJZXhsVStEcEtlRHc0OTNHRHlqanRSdkNRPT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.10.0/Loco-Mart-Admin-Setup_0.10.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXJ4TWM1d0NQcGVjWnlUSHlia1R4bUVWMlFuWEdwK0xxQWxwYklyVm9SL3Z1THpEallOKzNva1VoUnVqRmRpenlDV2EyZnFaeWZjZE5MdmZsZFhNVGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgxNzQwCWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMTEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMS4wCjI3U2FkQ2Y3ZjU3WFdnSUJMa1dJaURBUnZvdnQ5UE5KUmU5cEZ6cDdUd05zSDB2dWFCbkllYjZhVHBBTlFoc2thcCttVHpRSGhjK2R5cmt6VE5xYURBPT0K",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.11.0/Loco-Mart-Admin-Setup_0.11.0.exe"
                                          }
                   }
 }
