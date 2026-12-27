@@ -1,11 +1,11 @@
 {
-    "version":  "0.15.0",
-    "notes":  "API keys with packages and prepaid credit, a Visitors screen, a roomier side list, a new sign-in page, and you stay signed in through later updates.",
-    "pub_date":  "2026-12-27T19:25:06Z",
+    "version":  "0.16.0",
+    "notes":  "Offline models: four models that translate Luganda, Runyankore and other Ugandan languages, and filters by purpose, language, memory, size and maker.",
+    "pub_date":  "2026-12-27T20:04:15Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXZpSStNUmxCWjNoQVFNK3pMbE5vZ0lMRCtuby82OFl5N2xteTc3SXNPSUJpY0dmK3V0cVdNdi9qTWpiWW1BdHIvS21zNW9URkk0c2JJWUNteW4ybGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk5NDc2CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMTUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS4wCjVIK0RubVFJVXVkcDIvKzdSYnc3MFlOMm14bmZPVXpKMkZCN2o1VnFPaStjcWJ4YTcwUzVzdWNWaTAvOGU2ZVhnSXBVbmkyMXB6RS9mM3VkV28xM0RBPT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.15.0/Loco-Mart-Admin-Setup_0.15.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXBtY1VUalcyMzRmLzFzNUxSbGxUK0ZqRThOSmtTNFl6bWFtK25QbjlYOEdFL3UzUWllNGdVUFpGQ25ndFBHQ0pyZWNKNm9PenBlRGxNWU9zcDZTRmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDAxODIzCWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMTYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNi4wCndMeUNCTGNKcGJQZGhIV3FLRGc4bGw2cTNMcWhDVXpLdDJHM3ViU0dVUzFpYkdEYzZXaFN1WENrVDJOVzBkSUU2Y1NCaW8zcmw0NzVGYys3T3d2ekJBPT0K",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.16.0/Loco-Mart-Admin-Setup_0.16.0.exe"
                                          }
                   }
 }
