@@ -1,11 +1,11 @@
 {
-    "version":  "0.14.0",
-    "notes":  "New: the Courses screen. Teachers write Academy courses with lessons, files, timed assessments and a final exam, and you approve them before students see them. Students now show lessons, assessments passed and the final grade. Offline AI models can be downloaded and run on this computer.",
-    "pub_date":  "2026-12-27T18:17:03Z",
+    "version":  "0.15.0",
+    "notes":  "API keys with packages and prepaid credit, a Visitors screen, a roomier side list, a new sign-in page, and you stay signed in through later updates.",
+    "pub_date":  "2026-12-27T19:25:06Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXVGU1lmamNuYWRFSVFqQzVndWZIMzZqOHI1R29jYlVJVGU1N1BEWFp5NEtzOVMydUx5QUJ0MFJVdnN3OG9jb1FtaGJ6aEhSQmRqZ2xhYTF2RkRWa2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk1MzM2CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMTQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4wCkMvOWlwWWNZQjRBS2ErNGx1djNVL21URlBFYW8xZG4wSUFyOFdINW1NWEdqclBLZEl2Zk9LbWpCVFBkVGkzOU4vdHFFWjFNdVdqcTFWTGhwdW44YkJnPT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.14.0/Loco-Mart-Admin-Setup_0.14.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXZpSStNUmxCWjNoQVFNK3pMbE5vZ0lMRCtuby82OFl5N2xteTc3SXNPSUJpY0dmK3V0cVdNdi9qTWpiWW1BdHIvS21zNW9URkk0c2JJWUNteW4ybGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk5NDc2CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMTUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS4wCjVIK0RubVFJVXVkcDIvKzdSYnc3MFlOMm14bmZPVXpKMkZCN2o1VnFPaStjcWJ4YTcwUzVzdWNWaTAvOGU2ZVhnSXBVbmkyMXB6RS9mM3VkV28xM0RBPT0K",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.15.0/Loco-Mart-Admin-Setup_0.15.0.exe"
                                          }
                   }
 }
