@@ -1,11 +1,11 @@
 {
-    "version":  "0.17.0",
-    "notes":  "Offline models: download voice, picture and video models, try them in the app, and run one text, one voice and one picture or video model together when they fit in memory. The models list has pages. AI settings can connect the speech to text program.",
-    "pub_date":  "2026-12-27T21:14:35Z",
+    "version":  "0.18.0",
+    "notes":  "Connect voice, picture and video models to the website\u0027s AI API, and choose how many requests one picture and one video count as.",
+    "pub_date":  "2026-12-27T21:45:53Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWW9hS2U1NFdGZVdKR3RpMWZaQ3ZjV2lOTUdxeHIxSVQvTmNqaEhKTzJYdzlFZklmNzcrUEU5dm8zTlBrbXlzalhpK1NoT04xR3ZIY1lONmxnY2hDR1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA2MDEzCWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMTcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4wCktNdUpCVmw0NUZlRklmTzN6OVIxSW44Q1ZCN0JDOTVRR3NzZnlyMmFPSUZha3Z6cGVDdXdZMmJ2Si9rMmhGSDZVbnhpekorUUxRc1lLUnA3a1ZFWkRBPT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.17.0/Loco-Mart-Admin-Setup_0.17.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXNYaGtyL0RVMEtzTFpha0ZVVHM2NHIxU2xPbFFhNlJGMUZodzJ2eWJ0RWtMSHJuUFlsV3gzLzVVcHp3eDdHL2VUOThZd2ZqcHRuV3M3TjNrZENSdlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA3ODk5CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMTguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOC4wCjB4L0h6aEhjU2p4NThJaHpIeUtvdCtrRjFlWHFCMTh6YWMvMlQ2bkIwb3phSnVWVzdHYUNFR2FVYUg3UEFTMGU4aHBSVVl3Y3dUdG5vY29oSUxkNEFRPT0K",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.18.0/Loco-Mart-Admin-Setup_0.18.0.exe"
                                          }
                   }
 }
