@@ -1,11 +1,11 @@
 {
-    "version":  "0.21.0",
-    "notes":  "Premium accounts for the AI Playground: switch it on, set the price and the limits, and see who joined. New alert boxes, and the same modern dropdowns everywhere.",
-    "pub_date":  "2026-12-28T09:52:12Z",
+    "version":  "0.22.0",
+    "notes":  "New: the AI Builder screen. Choose the AI model that builds apps, open or close the Builder, set how many apps people can build, and see what was built and what it cost.",
+    "pub_date":  "2026-12-28T11:16:28Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWWd5dkNqWDlza3VzOXN3U254dTdtWENUQkRleGlPQ2FFSzFUVGxRNGVXbS9zeUtuRW1ZQ2Z1YUx0MXVza1JJc2F3aDl3cEo0ZFdNWmZSdUxLQ1Q3VlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUxMzE2CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMS4wCnpzYUlzUVFXUU84dnYxK3VEYVdxOW9BRXdHZHRLaGFQd0szMzh3aUJJdi9zcjltQUtZWXNGU2xKUjAzVUxOd0dmQ2N6bjk5OGtLd0xnaW9iVzdMMERnPT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.21.0/Loco-Mart-Admin-Setup_0.21.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWWhMdkYxWEJGZGVlOEoxQklEMWNBQm9GUmxuQ3VpaFR6NndYbUxhT3BLL1RrbDhKZ1o2cVNFazZzbDAxdXlyZFZOMlI1alY2cC9DNENKUzhCTnlLMHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU2NTU3CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMi4wCm1jdEw5b3lqSXBOR2kxNGF1dFc3aEZDYlh5Q1lESEhGeDMrS3Z6Zzhpb0dKbXJ4eUhkYnh6L21WMTZvVXU2aUtBNmpVaVBpbSt3Mkw4ekNYVE9ITUJ3PT0K",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.22.0/Loco-Mart-Admin-Setup_0.22.0.exe"
                                          }
                   }
 }
