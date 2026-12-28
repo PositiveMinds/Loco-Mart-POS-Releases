@@ -1,11 +1,11 @@
 {
-    "version":  "0.25.0",
-    "notes":  "Course card videos: a long or big video is cut to its first minute by itself before it is uploaded. Lesson videos have no limit.",
-    "pub_date":  "2026-12-28T16:33:17Z",
+    "version":  "0.26.0",
+    "notes":  "A notification bell for student messages: open one and it goes straight to that message. A new, cleaner chat screen for lesson questions and class discussion.",
+    "pub_date":  "2026-12-28T17:34:27Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXZVRmE2eVBSSHBOdytJQUlZc3BhSjZRQU1pTFYwWXBUVnpkTTBRaUpOcTk5Y2UyTk4yTnpjMi9rOHdrWkhkU05IMkgvU2x6U0pCY21MdEJ1NXpFZGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc1NTYyCWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNS4wClI0TkRxMTNEcFdzcVp2NldpOE1wYUFXT0czUmhJSXFaQ0wzMVFEdmlGeDQ0aXM1aEFib3BSaTRaZVRsSld0V21rMCtwL2lmTlRtV3hZWlFYcGhmekF3PT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.25.0/Loco-Mart-Admin-Setup_0.25.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWW8vbnpqVkp5VmcwZTVlMVB2eWxXU3hMUjN0SG4vVmxEaWVYZzJYdVVURnNHZmprdjJteGlvWk5IWjJzbUs1SXhnYXhTQ0pNQkZYdlk1WS82aEFTbUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc5MjQ1CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNi4wCkxQeWd4OWEzbjlNQUVQenBCc1M4ekpPNVNnQ0dTRUF0Tm84VnZxbGNPWFpld09LZXdFQVYxa1lDRDVvZnUxcmhJNnY0NmZtQTRzOXRLcDZoRGlScUFnPT0K",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.26.0/Loco-Mart-Admin-Setup_0.26.0.exe"
                                          }
                   }
 }
