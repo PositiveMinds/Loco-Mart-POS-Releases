@@ -1,11 +1,11 @@
 {
-    "version":  "0.18.0",
-    "notes":  "Connect voice, picture and video models to the website\u0027s AI API, and choose how many requests one picture and one video count as.",
-    "pub_date":  "2026-12-27T21:45:53Z",
+    "version":  "0.19.0",
+    "notes":  "Courses: give each course a fee and a duration, and upload notes for its students. Students: tick each course a student has paid for; its last day fills in by itself, and a course paid for on the website will tick itself once online payments are on. Assessments: draft questions with AI, checked by the teacher before they are used.",
+    "pub_date":  "2026-12-28T06:23:50Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXNYaGtyL0RVMEtzTFpha0ZVVHM2NHIxU2xPbFFhNlJGMUZodzJ2eWJ0RWtMSHJuUFlsV3gzLzVVcHp3eDdHL2VUOThZd2ZqcHRuV3M3TjNrZENSdlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA3ODk5CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMTguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOC4wCjB4L0h6aEhjU2p4NThJaHpIeUtvdCtrRjFlWHFCMTh6YWMvMlQ2bkIwb3phSnVWVzdHYUNFR2FVYUg3UEFTMGU4aHBSVVl3Y3dUdG5vY29oSUxkNEFRPT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.18.0/Loco-Mart-Admin-Setup_0.18.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXFEcGFQWTRhejhsRWRBYkdwd1REbzV2VllMVktZN1I2bVlpSkI1NE5WaTF4cVhPUEJ5ZDVkWXdiT0c2c3FlcDdGY2wrUklicVVGNkhKWWhnekpKTndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM4OTg2CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMTkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOS4wCkdRNVZqUHpmb1Ria0ZUOG5oMXdnbzk4eVV6QkI2M1BRSWZydHNRMnR0dm9Mc3EwT1VYQlVQVDM2cVBBOFZqZXBWQ0t3NWNJQmF0bTNDbjRyWTYyNERBPT0K",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.19.0/Loco-Mart-Admin-Setup_0.19.0.exe"
                                          }
                   }
 }
