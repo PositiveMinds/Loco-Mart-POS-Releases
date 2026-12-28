@@ -1,11 +1,11 @@
 {
-    "version":  "0.23.0",
-    "notes":  "AI Builder: set how many files one app may have, and how often the AI may change a finished app.",
-    "pub_date":  "2026-12-28T12:36:40Z",
+    "version":  "0.24.0",
+    "notes":  "AI Builder: see the apps people published and what was reported about them, and take an app down. The list appears once apps have an address.",
+    "pub_date":  "2026-12-28T13:24:26Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWW1xSkRjWEdhLzlOVnNQdXpYS1gweVR1M2RFcm9sUG5mNXg0clhvNmYyVnF6OVh5UUlnQ1lncS96WnB0ZFZVYktvSUU1T0RRZm1pNjgxQU1yR1lVWEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYxMzcxCWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMy4wCnBWQ1RaejVWdkxFcnoxVWN0YnNzUjIzOTRoNURhOVEwYkVKRDJCbzlxQXpBSG94SEZyMTZEeTNiZDk4UGJyVGlLa3hpd2FSSTdEUERsaTNMdlhtVENnPT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.23.0/Loco-Mart-Admin-Setup_0.23.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXJrZEZDTUJWbDI2eE5JaHg4U1RSK1BoNXk5U3VJb1NUM05xS2VKZnhRSEplSFZvSitYM3IyVk82Ui9MQ2dpaWpEUXdUN08vNkNIRnFqUVlSWEs0dVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY0MjMwCWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNC4wClM1QkFIRi9zSmI2WDdvN3hlb0twOXMvM3c3QUNBc1NYZ2FJYlN2U1BDTXR2VHVidUFDUjRIdGszRXBrRzQ0NlIrb3NuLzVoNGVaTm95WEJkSWRpMkFBPT0K",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.24.0/Loco-Mart-Admin-Setup_0.24.0.exe"
                                          }
                   }
 }
