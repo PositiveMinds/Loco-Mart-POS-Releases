@@ -1,11 +1,11 @@
 {
-    "version":  "0.26.0",
-    "notes":  "A notification bell for student messages: open one and it goes straight to that message. A new, cleaner chat screen for lesson questions and class discussion.",
-    "pub_date":  "2026-12-28T17:34:27Z",
+    "version":  "0.27.0",
+    "notes":  "Website pages: search, filters, and 10 pages at a time.",
+    "pub_date":  "2026-12-28T18:42:12Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWW8vbnpqVkp5VmcwZTVlMVB2eWxXU3hMUjN0SG4vVmxEaWVYZzJYdVVURnNHZmprdjJteGlvWk5IWjJzbUs1SXhnYXhTQ0pNQkZYdlk1WS82aEFTbUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc5MjQ1CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNi4wCkxQeWd4OWEzbjlNQUVQenBCc1M4ekpPNVNnQ0dTRUF0Tm84VnZxbGNPWFpld09LZXdFQVYxa1lDRDVvZnUxcmhJNnY0NmZtQTRzOXRLcDZoRGlScUFnPT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.26.0/Loco-Mart-Admin-Setup_0.26.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWWxXY01ieS9RaGo3cC95dzZZMEZ0YkJORmpXSXpCUDF2TmM0a1phZTZBcnBmUHRXT0VGTmRKQm53cFpmc0Q4dFV6UnVpUE42enJDekVRcU1WbEtIdndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDgzMjI1CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNy4wCjhDekFEYzNLRDBoWGVWUkMzQmdkSkNiR244YnRXRjVGM2FMSnMrTytrV0JBY0xzVHJhckE3cjFCSjBpT1BqNlVJYUtKamVnS2xYSWlqMnNPUUVQdEFBPT0K",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.27.0/Loco-Mart-Admin-Setup_0.27.0.exe"
                                          }
                   }
 }
