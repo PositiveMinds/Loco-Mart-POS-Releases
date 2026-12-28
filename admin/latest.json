@@ -1,11 +1,11 @@
 {
-    "version":  "0.27.0",
-    "notes":  "Website pages: search, filters, and 10 pages at a time.",
-    "pub_date":  "2026-12-28T18:42:12Z",
+    "version":  "0.28.0",
+    "notes":  "Courses: choose a level for each course, Beginner, Intermediate or Expert. The website shows it on the course\u0027s card, and students can filter by it.",
+    "pub_date":  "2026-12-28T22:25:48Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWWxXY01ieS9RaGo3cC95dzZZMEZ0YkJORmpXSXpCUDF2TmM0a1phZTZBcnBmUHRXT0VGTmRKQm53cFpmc0Q4dFV6UnVpUE42enJDekVRcU1WbEtIdndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDgzMjI1CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNy4wCjhDekFEYzNLRDBoWGVWUkMzQmdkSkNiR244YnRXRjVGM2FMSnMrTytrV0JBY0xzVHJhckE3cjFCSjBpT1BqNlVJYUtKamVnS2xYSWlqMnNPUUVQdEFBPT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.27.0/Loco-Mart-Admin-Setup_0.27.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXVSSDhnWS9HQ2ZrTnYwNmdLZldnbU9zYnZjUmFucStCVHRXZzl1R01JcWJnTW1qV0xnTm93R1pmRWkyMEtvRGlxV1g3WVRPRGlZcENDUjYxeUJuUmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk2Njk0CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yOC4wCko3U1Z4NjNaOWM3dkFhZTFIeDF3MWozcnZLQmVJNXJYblFiRDJuQm82YmdjQ0pWOUVGNnI3eDhCeEtpS05GSkM0SlZZQjU3MUJJQWtjZy85VkZFUUNBPT0K",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.28.0/Loco-Mart-Admin-Setup_0.28.0.exe"
                                          }
                   }
 }
