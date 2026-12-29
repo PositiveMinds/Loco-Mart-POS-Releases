@@ -1,11 +1,11 @@
 {
-    "version":  "0.28.0",
-    "notes":  "Courses: choose a level for each course, Beginner, Intermediate or Expert. The website shows it on the course\u0027s card, and students can filter by it.",
-    "pub_date":  "2026-12-28T22:25:48Z",
+    "version":  "0.29.0",
+    "notes":  "The AI Builder\u0027s coding agent: set its limits, connect computers that go on with tasks while pages are closed, and choose the computer that keeps the projects. All of it is off until you turn it on.",
+    "pub_date":  "2026-12-29T10:26:39Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXVSSDhnWS9HQ2ZrTnYwNmdLZldnbU9zYnZjUmFucStCVHRXZzl1R01JcWJnTW1qV0xnTm93R1pmRWkyMEtvRGlxV1g3WVRPRGlZcENDUjYxeUJuUmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk2Njk0CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yOC4wCko3U1Z4NjNaOWM3dkFhZTFIeDF3MWozcnZLQmVJNXJYblFiRDJuQm82YmdjQ0pWOUVGNnI3eDhCeEtpS05GSkM0SlZZQjU3MUJJQWtjZy85VkZFUUNBPT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.28.0/Loco-Mart-Admin-Setup_0.28.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXQ5QmVVcGxDOU9vMmhWOW00d05xRHBUanFtVlg2SmtzVjBGQUlNem9uTkRpL2hIVG11aUhXTzlJSFpubHFqU2N1QWVMdEYrc0UzUGxHY01MZlFLM2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM5OTc1CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yOS4wClRUZElxU2pQUHp6Ny9vbUdNOVdyQ1Ewbm5HYmQ0V3Yrc0JLNk1SUm94ZHB0K1JlUWxwTWhqWDBPV2pRL2FYcVNpNThQdHBsWlczWjZlNFp2QjIzeURnPT0K",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.29.0/Loco-Mart-Admin-Setup_0.29.0.exe"
                                          }
                   }
 }
