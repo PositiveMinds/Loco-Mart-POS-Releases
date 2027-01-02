@@ -1,11 +1,11 @@
 {
-    "version":  "0.29.0",
-    "notes":  "The AI Builder\u0027s coding agent: set its limits, connect computers that go on with tasks while pages are closed, and choose the computer that keeps the projects. All of it is off until you turn it on.",
-    "pub_date":  "2026-12-29T10:26:39Z",
+    "version":  "0.30.0",
+    "notes":  "Website pages: a switch beside each page turns it on or off. Home, software and contact always stay on. History shows each switch.",
+    "pub_date":  "2027-01-02T18:24:47Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWXQ5QmVVcGxDOU9vMmhWOW00d05xRHBUanFtVlg2SmtzVjBGQUlNem9uTkRpL2hIVG11aUhXTzlJSFpubHFqU2N1QWVMdEYrc0UzUGxHY01MZlFLM2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM5OTc1CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yOS4wClRUZElxU2pQUHp6Ny9vbUdNOVdyQ1Ewbm5HYmQ0V3Yrc0JLNk1SUm94ZHB0K1JlUWxwTWhqWDBPV2pRL2FYcVNpNThQdHBsWlczWjZlNFp2QjIzeURnPT0K",
-                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.29.0/Loco-Mart-Admin-Setup_0.29.0.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMWcxODRyRHpUWW9haCt5NjNWek54MjZoUG44T2FsQktBU0RBdElnVDJFbjhkUzN5ODdFYlpVL3ovMVh1UklwWjEwSmZoK3puQnJkaUhKcU5TdHBTWVlMYWRVVVF3ZUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTE0MjU0CWZpbGU6TG9jbyBNYXJ0IEFkbWluXzAuMzAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zMC4wCkdKenhLUU1OdVpyVkQ0K09iakJkb1VrSEpuMitLOTdSLzh0cEZlcnR1QWloSkhWSjdFaTdqYmpFZGVNTFlMNWVtc0JwbDMyeTIwVFhhRWU0OWhmdEF3PT0K",
+                                             "url":  "https://github.com/PositiveMinds/Loco-Mart-POS-Releases/releases/download/admin-v0.30.0/Loco-Mart-Admin-Setup_0.30.0.exe"
                                          }
                   }
 }
